@@ -80,7 +80,7 @@ GeneSpy uses custom local databases so you can visualize contexts in any genome,
 
 For an overview of the GeneSpy features, try the [tutorial](tutorial.html).
 
-Check the [user guide](https://github.com/PierreSimonGarcia/GeneSpy/wiki/User-guide.html) for more detailed instruction !
+Check the [user guide](https://github.com/PierreSimonGarcia/GeneSpy/wiki/User-guide) for more detailed instruction !
 
 </div>
 
