@@ -132,17 +132,9 @@ version 1.1:
 
 GeneSpy is distributed under [CeCILL](https://cecill.info/licences.fr.html) licence.
 
-For Linux:
 
-[Source code for Linux](GeneSpy_Linux_src_1.2.tar.gz)
+[Source codes](https://github.com/PierreSimonGarcia/GeneSpy)
 
-For MacOS:
-
-[Source code for MacOS](GeneSpy_MacOS_src_1.2.tar.gz)
-
-For Windows:
-
-[Source code for Windows](GeneSpy_Windows_src_1.2.tar.gz)
 
 Last update : Monday, April 16th 2018.
 
