@@ -9,7 +9,7 @@
 
 ## Get GeneSpy
 
-GeneSpy is distributed under [CeCILL](http://www.cecill.info/licences/Licence_CeCILL_V2.1-en.html) licence.
+GeneSpy is distributed under [CeCILL](https://cecill.info/licences.fr.html) licence.
 
 
 
