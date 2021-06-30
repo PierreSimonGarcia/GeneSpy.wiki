@@ -80,7 +80,7 @@ GeneSpy uses custom local databases so you can visualize contexts in any genome,
 
 For an overview of the GeneSpy features, try the [tutorial](tutorial.html).
 
-Check the [user guide](user_guide.html) for more detailed instruction !
+Check the [user guide](user guide.md) for more detailed instruction !
 
 </div>
 
@@ -130,7 +130,7 @@ version 1.1:
 
 ## Get GeneSpy
 
-GeneSpy is distributed under [CeCILL](http://www.cecill.info/licences/Licence_CeCILL_V2.1-en.html) licence.
+GeneSpy is distributed under [CeCILL](https://cecill.info/licences.fr.html) licence.
 
 For Linux:
 
